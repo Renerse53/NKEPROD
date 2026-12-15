@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Расписание мероприятий студенческого клуба.">
+  <title>Расписание — Студклуб</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <input class="theme-toggle" type="checkbox" id="theme-toggle" aria-label="Переключить тёмную тему">
+  <div class="site-shell">
+    <header class="header">
+      <a class="logo" href="index.html"><span class="logo-mark">СК</span><span>СТУДКЛУБ</span></a>
+      <nav class="nav" aria-label="Главная навигация"><a href="index.html#about">О клубе</a><a href="index.html#events">Мероприятия</a><a class="active" href="schedule.html">Расписание</a><a href="index.html#contact">Контакты</a></nav>
+      <label class="theme-label" for="theme-toggle"><span class="theme-icon">☾</span><span>Тема</span></label>
+    </header>
+    <main>
+      <section class="schedule-hero"><p class="eyebrow"><span class="eyebrow-dot"></span> ПЛАНИРУЙ СВОЁ ВРЕМЯ</p><h1>Расписание <span>событий.</span></h1><p>Выбирай то, что тебе по душе, и присоединяйся к нам.</p><a class="back-link" href="index.html">← На главную</a></section>
+      <section class="section schedule-section">
+        <div class="schedule-tools">
+          <div class="filter-wrap">
+            <input type="radio" name="filter" id="all" checked><label for="all">Все события</label>
+            <input type="radio" name="filter" id="lectures"><label for="lectures">Лекции</label>
+            <input type="radio" name="filter" id="workshops"><label for="workshops">Воркшопы</label>
+            <input type="radio" name="filter" id="sport"><label for="sport">Спорт</label>
+          </div>
+          <div class="search-placeholder"><span>⌕</span><input type="search" aria-label="Поиск мероприятий (демо-поле)" placeholder="Поиск мероприятий..." disabled><small>демо</small></div>
+        </div>
+        <div class="schedule-grid">
+          <article class="event-card schedule-card lecture" id="event-1"><div class="event-visual visual-yellow"><span class="event-symbol">✷</span><span class="event-type">ЛЕКЦИЯ</span></div><div class="event-info"><div class="event-meta">18 ДЕКАБРЯ · 15:00</div><h3>Как превратить идею в проект</h3><p>Практические советы по запуску собственной инициативы.</p><a class="event-link" href="#modal-1">Детали ↗</a></div></article>
+          <article class="event-card schedule-card workshop" id="event-2"><div class="event-visual visual-lilac"><span class="event-symbol">⌘</span><span class="event-type">ВОРКШОП</span></div><div class="event-info"><div class="event-meta">20 ДЕКАБРЯ · 16:00</div><h3>Дизайн без страха</h3><p>Создаём простые и красивые макеты вместе.</p><a class="event-link" href="#modal-2">Детали ↗</a></div></article>
+          <article class="event-card schedule-card sport" id="event-3"><div class="event-visual visual-green"><span class="event-symbol">↗</span><span class="event-type">СПОРТ</span></div><div class="event-info"><div class="event-meta">22 ДЕКАБРЯ · 14:00</div><h3>Командный турнир</h3><p>Дружеские соревнования и хорошее настроение.</p><a class="event-link" href="#modal-3">Детали ↗</a></div></article>
+          <article class="event-card schedule-card other" id="event-4"><div class="event-visual visual-pink"><span class="event-symbol">♫</span><span class="event-type">ВСТРЕЧА</span></div><div class="event-info"><div class="event-meta">24 ДЕКАБРЯ · 17:00</div><h3>Музыкальный вечер</h3><p>Знакомимся и делимся любимой музыкой.</p><a class="event-link" href="#modal-4">Детали ↗</a></div></article>
+          <article class="event-card schedule-card workshop" id="event-5"><div class="event-visual visual-blue"><span class="event-symbol">✎</span><span class="event-type">ВОРКШОП</span></div><div class="event-info"><div class="event-meta">26 ДЕКАБРЯ · 13:00</div><h3>Мастерская плакатов</h3><p>Пробуем визуальные приёмы и работаем в команде.</p><a class="event-link" href="#modal-5">Детали ↗</a></div></article>
+          <article class="event-card schedule-card lecture" id="event-6"><div class="event-visual visual-orange"><span class="event-symbol">☼</span><span class="event-type">ЛЕКЦИЯ</span></div><div class="event-info"><div class="event-meta">28 ДЕКАБРЯ · 12:00</div><h3>Навыки для будущего</h3><p>Обсуждаем полезные компетенции и карьеру.</p><a class="event-link" href="#modal-6">Детали ↗</a></div></article>
+        </div>
+        <p class="filter-note">Фильтр работает без JavaScript — с помощью CSS-состояния :checked.</p>
+      </section>
+    </main>
+    <footer class="footer"><a class="logo" href="index.html"><span class="logo-mark">СК</span><span>СТУДКЛУБ</span></a><p>Создаём студенческую жизнь вместе.</p><span>© 2026 Студенческий клуб</span></footer>
+  </div>
+
+  <section class="modal" id="modal-1" aria-labelledby="modal-title-1"><div class="modal-box"><a class="modal-close" href="#event-1" aria-label="Закрыть окно">×</a><p class="eyebrow">18 ДЕКАБРЯ · 15:00 · ЛЕКЦИЯ</p><h2 id="modal-title-1">Как превратить идею в проект</h2><p>Разберём, как сформулировать цель, определить первые шаги и собрать команду для реализации идеи.</p><p><b>Место:</b> аудитория клуба. <b>Продолжительность:</b> 60 минут.</p></div></section>
+  <section class="modal" id="modal-2" aria-labelledby="modal-title-2"><div class="modal-box"><a class="modal-close" href="#event-2" aria-label="Закрыть окно">×</a><p class="eyebrow">20 ДЕКАБРЯ · 16:00 · ВОРКШОП</p><h2 id="modal-title-2">Дизайн без страха</h2><p>Практическое занятие: познакомимся с композицией, цветом и типографикой, а затем соберём собственный макет.</p><p><b>Место:</b> аудитория клуба. <b>Продолжительность:</b> 90 минут.</p></div></section>
+  <section class="modal" id="modal-3" aria-labelledby="modal-title-3"><div class="modal-box"><a class="modal-close" href="#event-3" aria-label="Закрыть окно">×</a><p class="eyebrow">22 ДЕКАБРЯ · 14:00 · СПОРТ</p><h2 id="modal-title-3">Командный турнир</h2><p>Собирай команду и приходи на дружеские соревнования. Главное — участие и поддержка друг друга.</p><p><b>Место:</b> спортивный зал. <b>Продолжительность:</b> 90 минут.</p></div></section>
+  <section class="modal" id="modal-4" aria-labelledby="modal-title-4"><div class="modal-box"><a class="modal-close" href="#event-4" aria-label="Закрыть окно">×</a><p class="eyebrow">24 ДЕКАБРЯ · 17:00 · ВСТРЕЧА</p><h2 id="modal-title-4">Музыкальный вечер</h2><p>Неформальная встреча, на которой можно познакомиться, рассказать о любимых исполнителях и послушать музыку.</p><p><b>Место:</b> пространство клуба. <b>Продолжительность:</b> 60 минут.</p></div></section>
+  <section class="modal" id="modal-5" aria-labelledby="modal-title-5"><div class="modal-box"><a class="modal-close" href="#event-5" aria-label="Закрыть окно">×</a><p class="eyebrow">26 ДЕКАБРЯ · 13:00 · ВОРКШОП</p><h2 id="modal-title-5">Мастерская плакатов</h2><p>Познакомимся с визуальными приёмами и создадим плакат для выдуманного события.</p><p><b>Место:</b> аудитория клуба. <b>Продолжительность:</b> 90 минут.</p></div></section>
+  <section class="modal" id="modal-6" aria-labelledby="modal-title-6"><div class="modal-box"><a class="modal-close" href="#event-6" aria-label="Закрыть окно">×</a><p class="eyebrow">28 ДЕКАБРЯ · 12:00 · ЛЕКЦИЯ</p><h2 id="modal-title-6">Навыки для будущего</h2><p>Поговорим о гибких навыках, командной работе и том, как развиваться во время учёбы.</p><p><b>Место:</b> аудитория клуба. <b>Продолжительность:</b> 60 минут.</p></div></section>
+</body>
+</html>
